@@ -59,6 +59,7 @@ _Suggested Code_ (name, link, why):
 9. Decentralized, open source, blockchain, p2p, encrypted, etc
 
 _Suggested Code_ (name, link, why):
--Shareaza, p2p file sharing, link coming
+-Shareaza, p2p file sharing, [link](https://sourceforge.net/projects/shareaza/)
+- Envy, p2p fork of shareaza, [link](https://sourceforge.net/projects/getenvy/)
 - EOS, Blockchain, [link](http://eos.io)
 - LBRY, Blockchain+filesharing, [link](lbry.com)
