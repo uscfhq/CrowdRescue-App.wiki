@@ -15,8 +15,8 @@ _Suggested Code_ (name, link, why):
 2. It will be community managed with eBay/CouchSurfing style upvotes and downvotes with comments for each transaction (ie. A transaction can be a victim contacting a dispatcher, a dispatcher deploying a SAR team, a SAR team rescuing a family etc).
 
 _Suggested Code_ (name, link, why):
-- Couchsurfing.Com, for example
-- eBay, for example
+- Couchsurfing.Com, for example, [link](couchsurfing.com)
+- eBay, for example, [link](ebay.com)
 
 
 3. It will give everyone the option to reveal their GPS location.
